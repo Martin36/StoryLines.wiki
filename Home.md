@@ -1,0 +1,1 @@
+AngularFire API: https://github.com/firebase/angularfire/blob/master/docs/reference.md
